@@ -252,6 +252,30 @@ export const TEAM_MEMBERS = [
   },
 
   {
+    Icon: Zap,
+    image: "/images/aryaman.jpg",
+    name: "Aryaman",
+    dept: "Dept. of Electrical Engineering, IIT-BHU Varanasi",
+    role: "Power Electronics - Intern",
+    accent: "#826015",
+    bio: [
+      "Electrical Engineering student at IIT-BHU, Varanasi.",
+      "Works on power electronics at AEDI.",
+    ],
+  },
+  {
+    Icon: Code,
+    image: "/images/sahil.jpg",
+    name: "Sahil",
+    dept: "Dept. of Electrical Engineering, DTU",
+    role: "Circuitry & Verifications - Intern",
+    accent: "#826015",
+    bio: [
+      "Electrical Engineering student at Delhi Technological University (DTU).",
+      "Works on circuitry and verification at AEDI.",
+    ],
+  },
+  {
     Icon: Code,
     image: "/images/duke.jpg",
     name: "Duke Jain",
@@ -275,30 +299,6 @@ export const TEAM_MEMBERS = [
       "Currently pursuing B.Tech in Biochemical Engineering and Biotechnology (1st year) at IIT Delhi",
       "Research enthusiast",
       "Undertaking research projects in AI/ML and computational Biology",
-    ],
-  },
-  {
-    Icon: Zap,
-    image: "/images/aryaman.jpg",
-    name: "Aryaman",
-    dept: "Dept. of Electrical Engineering, IIT-BHU Varanasi",
-    role: "Power Electronics - Intern",
-    accent: "#826015",
-    bio: [
-      "Electrical Engineering student at IIT-BHU, Varanasi.",
-      "Works on power electronics at AEDI.",
-    ],
-  },
-  {
-    Icon: Code,
-    image: "/images/sahil.jpg",
-    name: "Sahil",
-    dept: "Dept. of Electrical Engineering, DTU",
-    role: "Circuitry & Verifications - Intern",
-    accent: "#826015",
-    bio: [
-      "Electrical Engineering student at Delhi Technological University (DTU).",
-      "Works on circuitry and verification at AEDI.",
     ],
   },
 ];
